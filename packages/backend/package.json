@@ -58,7 +58,7 @@
     },
     "dependencies": {
         "@linear/sdk": "^13.0.0",
-        "@opensdks/runtime": "0.0.16",
+        "@opensdks/runtime": "0.0.22",
         "@opensdks/sdk-venice": "0.0.14",
         "@prisma/client": "^4.16.0",
         "@sentry/node": "^7.55.2",
