@@ -4207,22 +4207,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@opensdks/fetch-links@npm:0.0.17":
-  version: 0.0.17
-  resolution: "@opensdks/fetch-links@npm:0.0.17"
-  checksum: c81f3214bb97680e0784494caa4585136da324c6395d466a7ab6c1f0f0ac7ea852b5ebbe2fef9ffc46f4c0f055528853ebe0b2101b57ee8f9ecbfcd6db4b24ea
+"@opensdks/fetch-links@npm:0.0.21":
+  version: 0.0.21
+  resolution: "@opensdks/fetch-links@npm:0.0.21"
+  checksum: 7abc501ecde0d640b5dc5185004b8ed78e9ae3c3120d7498f826581fe8430bf84c21d4d1d21d0b4634acac418cc94adb3022638ce69ad801d35e5378c0c96dca
   languageName: node
   linkType: hard
 
-"@opensdks/runtime@npm:0.0.16":
-  version: 0.0.16
-  resolution: "@opensdks/runtime@npm:0.0.16"
+"@opensdks/runtime@npm:0.0.22":
+  version: 0.0.22
+  resolution: "@opensdks/runtime@npm:0.0.22"
   dependencies:
-    "@opensdks/fetch-links": 0.0.17
-    openapi-fetch: 0.8.1
-    openapi-typescript-helpers: 0.0.4
-    openapi3-ts: 4.1.2
-  checksum: 8664e6b416b7e419335d5b0ab04df37a266c1aa0237a5131f13d172feda3608db1edf375e3bf64331176788524aa65e1eecb9e7bdeadebb30962f3ae67946a8a
+    "@opensdks/fetch-links": 0.0.21
+    openapi-fetch: ^0.13.3
+    openapi-typescript-helpers: ^0.0.15
+    openapi3-ts: ^4.4.0
+  checksum: a15dfab30efac199233a653d7c41634cac927c16108c06c44897f54a0069001ef732f28ee647a4729065f1ef02f58a800a7867e77c7b2d99f1191e2b9d96b878
   languageName: node
   linkType: hard
 
@@ -5229,7 +5229,7 @@ __metadata:
     "@babel/preset-env": ^7.19.4
     "@babel/preset-typescript": ^7.18.6
     "@linear/sdk": ^13.0.0
-    "@opensdks/runtime": 0.0.16
+    "@opensdks/runtime": 0.0.22
     "@opensdks/sdk-venice": 0.0.14
     "@prisma/client": ^4.16.0
     "@sentry/node": ^7.55.2
@@ -22885,28 +22885,28 @@ __metadata:
   languageName: node
   linkType: hard
 
-"openapi-fetch@npm:0.8.1":
-  version: 0.8.1
-  resolution: "openapi-fetch@npm:0.8.1"
+"openapi-fetch@npm:^0.13.3":
+  version: 0.13.5
+  resolution: "openapi-fetch@npm:0.13.5"
   dependencies:
-    openapi-typescript-helpers: ^0.0.4
-  checksum: 9bdc37b21bc662af2826c51165ea1e1b0fa5ac05076852870457800d85b0a9bbf3466f905919fba014badd7143946e86640f748dd5720d49445d32d16429ccab
+    openapi-typescript-helpers: ^0.0.15
+  checksum: 7f6947d074d3a66fbc1641e46b20652cc92412e6b3238259a29ad72ef6eca5b4ac7529826ff97660fc6ebc8c38f2f151ad66e9e93f16b0736bec5c150f73b06f
   languageName: node
   linkType: hard
 
-"openapi-typescript-helpers@npm:0.0.4, openapi-typescript-helpers@npm:^0.0.4":
-  version: 0.0.4
-  resolution: "openapi-typescript-helpers@npm:0.0.4"
-  checksum: d06d62f9669db5110f32ef36a70f9f2698dd7ad03ba41968baf13e1091caaf23c4af6f8a79103cfd68f65046da4284dcc2f75e9950e9170115189b545e3030fc
+"openapi-typescript-helpers@npm:^0.0.15":
+  version: 0.0.15
+  resolution: "openapi-typescript-helpers@npm:0.0.15"
+  checksum: feec0f25d708aaacc086dafd3e21001329b47984f30e24877b34d053fbccd52f3b3a19b1715fda2ed5afaca7056872576eed7de8f64855d2472507dc6df626ca
   languageName: node
   linkType: hard
 
-"openapi3-ts@npm:4.1.2":
-  version: 4.1.2
-  resolution: "openapi3-ts@npm:4.1.2"
+"openapi3-ts@npm:^4.4.0":
+  version: 4.4.0
+  resolution: "openapi3-ts@npm:4.4.0"
   dependencies:
-    yaml: ^2.2.2
-  checksum: 019a66f4195966bf58ee29f913b91e39975616458fdb40a15507a3b3e338eacfc882def0dda1a5001edf962e382ed6f46c8a0d40684adcccb868960267df30d9
+    yaml: ^2.5.0
+  checksum: d3c9c375e468e3552d0f769fb8dd07906d499f19a3d16b41c9b98ba8604c7e783bb15f36ac8fe28e0da3290743e48de4ecf0c1201b74d8b549a520e88776de5d
   languageName: node
   linkType: hard
 
@@ -31137,12 +31137,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"yaml@npm:^2.2.2, yaml@npm:^2.3.4":
+"yaml@npm:^2.3.4":
   version: 2.4.5
   resolution: "yaml@npm:2.4.5"
   bin:
     yaml: bin.mjs
   checksum: f8efd407c07e095f00f3031108c9960b2b12971d10162b1ec19007200f6c987d2e28f73283f4731119aa610f177a3ea03d4a8fcf640600a25de1b74d00c69b3d
+  languageName: node
+  linkType: hard
+
+"yaml@npm:^2.5.0":
+  version: 2.7.1
+  resolution: "yaml@npm:2.7.1"
+  bin:
+    yaml: bin.mjs
+  checksum: 385f8115ddfafdf8e599813cca8b2bf4e3f6a01b919fff5ae7da277e164df684d7dfe558b4085172094792b5a04786d3c55fa8b74abb0ee029873f031150bb80
   languageName: node
   linkType: hard
 
